@@ -1,0 +1,102 @@
+[
+  {
+    "nome": "Zapdos",
+    "poder": 100,
+    "categoria": "Elétrico e Voador"
+  },
+  {
+    "nome": "Kyogre",
+    "poder": 95,
+    "categoria": "Água"
+  },
+  {
+    "nome": "Giratina",
+    "poder": 93,
+    "categoria": "Fantasma e Dragão"
+  },
+  {
+    "nome": "Machamp",
+    "poder": 88,
+    "categoria": "Lutador"
+  },
+  {
+    "nome": "Alakazam",
+    "poder": 90,
+    "categoria": "Psíquico"
+  },
+  {
+    "nome": "Solgaleo",
+    "poder": 87,
+    "categoria": "Psíquico e Aço"
+  },
+  {
+    "nome": "Lunala",
+    "poder": 85,
+    "categoria": "Psíquico e Fantasma"
+  },
+  {
+    "nome": "Heatran",
+    "poder": 82,
+    "categoria": "Fogo e Aço"
+  },
+  {
+    "nome": "Deoxys (Speed)",
+    "poder": 80,
+    "categoria": "Psíquico"
+  },
+  {
+    "nome": "Shaymin",
+    "poder": 84,
+    "categoria": "Planta"
+  },
+  {
+    "nome": "Rayquaza",
+    "poder": 99,
+    "categoria": "Dragão e Voador"
+  },
+  {
+    "nome": "Groudon",
+    "poder": 95,
+    "categoria": "Terrestre"
+  },
+  {
+    "nome": "Mewtwo",
+    "poder": 98,
+    "categoria": "Psíquico"
+  },
+  {
+    "nome": "Xerneas",
+    "poder": 94,
+    "categoria": "Fada"
+  },
+  {
+    "nome": "Yveltal",
+    "poder": 94,
+    "categoria": "Sombrio e Voador"
+  },
+  {
+    "nome": "Dialga",
+    "poder": 96,
+    "categoria": "Aço e Dragão"
+  },
+  {
+    "nome": "Palkia",
+    "poder": 96,
+    "categoria": "Água e Dragão"
+  },
+  {
+    "nome": "Articuno",
+    "poder": 85,
+    "categoria": "Gelo e Voador"
+  },
+  {
+    "nome": "Moltres",
+    "poder": 85,
+    "categoria": "Fogo e Voador"
+  },
+  {
+    "nome": "Sylveon",
+    "poder": 78,
+    "categoria": "Fada"
+  }
+]
